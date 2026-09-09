@@ -15,6 +15,8 @@ import serial
 import serial.tools.list_ports
 import paho.mqtt.client as mqtt
 
+import utils.transport
+import utils.session
 # ==========================================
 # CONFIGURATION
 # ==========================================
